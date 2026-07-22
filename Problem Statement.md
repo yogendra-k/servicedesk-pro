@@ -157,6 +157,14 @@ Each role sees only the menu options, data, and actions it is authorized for. Au
 | **Supervisor L2** | Reviews tickets escalated from L1; can approve, reject, return to submitter, or return to L1; oversees department-level workflow |
 | **Admin** | Manages users, roles, teams, departments, SLA rules, and system configuration; no ticket approval authority |
 
+
+NEW TABLE
+| Role | Can Create | Can Assign | Can Submit | Approval Authority |
+|---|---|---|---|---|
+| **Individual Contributor** | ✅ | ✅ (pre-submission) | ✅ | None |
+| **Supervisor L1** | ✅ | ✅ (within team/dept) | ✅ | Approves IC tickets |
+| **Supervisor L2** | ✅ | ✅ (within dept) | ✅ | Auto-approved |
+| **Admin** | ✅ | ✅ (anywhere) | ✅ | Auto-approved |
 ---
 
 ## 6. Core Workflows
