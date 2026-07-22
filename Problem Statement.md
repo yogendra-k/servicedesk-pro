@@ -150,6 +150,13 @@ An intelligent assistance layer including:
 
 Each role sees only the menu options, data, and actions it is authorized for. Authorization is enforced at the API layer — the UI reflects it, but does not control it.
 
+|Role |Description |
+|---|---|
+| **Individual Contributor** | Creates tickets, responds to return requests, views own ticket history and status |
+| **Supervisor L1** | Reviews and acts on tickets from their direct reports; can approve, reject, or return; manages team workload and assignments |
+| **Supervisor L2** | Reviews tickets escalated from L1; can approve, reject, return to submitter, or return to L1; oversees department-level workflow |
+| **Admin** | Manages users, roles, teams, departments, SLA rules, and system configuration; no ticket approval authority |
+
 ---
 
 ## 6. Core Workflows
