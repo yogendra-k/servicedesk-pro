@@ -425,6 +425,20 @@ Milestones:
   - Same validation and routing logic as manual creation
   - Supported formats: CSV, JSON, plain text (TBD)
 
+- Ticket Watchers (Future Phase)
+    - Any user can follow a ticket as a Watcher and receive 
+    - notifications on all state changes and comments without 
+    - having any workflow responsibility.
+
+    - Rules:
+        - Ticket owner, supervisors in the approval chain, 
+            or the user themselves can add a watcher
+        - The current ticket owner cannot add themselves — 
+            they already receive all notifications
+        - Watchers have read-only access to the ticket
+        - Watcher table is created in Phase 1 schema 
+            but feature is not exposed in UI until a future phase
+
 ---
 
 ## 12. Out of Scope
